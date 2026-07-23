@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SLS Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="device">
+
+    <header class="device-head">
+      <span class="dot"></span>
+      <span class="device-name">x.SLS CALCULATOR</span>
+    </header>
+
+    <section class="tape-window" id="tape-window" aria-live="polite">
+      <div class="tape" id="tape">
+        <pre class="tape-line banner">=================================
+        SLS CALCULATOR
+=================================</pre>
+      </div>
+    </section>
+    <div class="tape-tear" aria-hidden="true"></div>
+
+    <section class="controls">
+
+      <div class="field-row">
+        <label class="field" for="num1">
+          <span class="field-label">NUM 1</span>
+          <input id="num1" class="field-input" type="number" inputmode="decimal" placeholder="0" />
+        </label>
+        <label class="field" for="num2">
+          <span class="field-label">NUM 2</span>
+          <input id="num2" class="field-input" type="number" inputmode="decimal" placeholder="0" />
+        </label>
+      </div>
+
+      <div class="op-row" role="group" aria-label="Choose an operation">
+        <button class="key op" data-choice="1" type="button">
+          <span class="key-num">1</span><span class="key-sym">+</span>
+        </button>
+        <button class="key op" data-choice="2" type="button">
+          <span class="key-num">2</span><span class="key-sym">&minus;</span>
+        </button>
+        <button class="key op" data-choice="3" type="button">
+          <span class="key-num">3</span><span class="key-sym">&times;</span>
+        </button>
+        <button class="key op" data-choice="4" type="button">
+          <span class="key-num">4</span><span class="key-sym">&divide;</span>
+        </button>
+      </div>
+
+      <div class="action-row">
+        <button class="key clear" id="clear-btn" type="button">AC</button>
+        <button class="key equals" id="run-btn" type="button" disabled>RUN =</button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <div class="egg-overlay hidden" id="egg-overlay">
+    <video id="egg-video" class="egg-video" src="reveal.mp4" playsinline></video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
